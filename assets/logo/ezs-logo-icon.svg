@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" fill="#FFFFFF" rx="16"/>
+
+  <!-- Screen Icon Centered -->
+  <g transform="translate(35, 25)">
+    <!-- Top bar (housing) -->
+    <rect x="0" y="0" width="130" height="18" rx="3" fill="#1E2D3D"/>
+
+    <!-- Screen body -->
+    <rect x="6" y="18" width="118" height="115" fill="#2B5C8A" rx="1"/>
+
+    <!-- Zipper tracks -->
+    <rect x="0" y="18" width="6" height="115" fill="#1E2D3D" rx="1"/>
+    <rect x="124" y="18" width="6" height="115" fill="#1E2D3D" rx="1"/>
+
+    <!-- Screen mesh lines -->
+    <line x1="10" y1="42" x2="120" y2="42" stroke="#7AB8E0" stroke-width="0.5" opacity="0.35"/>
+    <line x1="10" y1="62" x2="120" y2="62" stroke="#7AB8E0" stroke-width="0.5" opacity="0.35"/>
+    <line x1="10" y1="82" x2="120" y2="82" stroke="#7AB8E0" stroke-width="0.5" opacity="0.35"/>
+    <line x1="10" y1="102" x2="120" y2="102" stroke="#7AB8E0" stroke-width="0.5" opacity="0.35"/>
+
+    <!-- EZS text -->
+    <text x="65" y="90" font-family="Inter, Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="5">EZS</text>
+
+    <!-- Bottom bar -->
+    <rect x="0" y="133" width="130" height="12" rx="3" fill="#1E2D3D"/>
+  </g>
+
+  <!-- Tagline -->
+  <text x="100" y="185" font-family="Inter, Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#8A9BAD" text-anchor="middle" letter-spacing="2.5">EXTERIOR ZIPPER SCREEN</text>
+</svg>

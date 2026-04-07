@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" width="400" height="160">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Dark background -->
+  <rect width="400" height="160" fill="#1E2D3D" rx="8"/>
+
+  <!-- Screen Icon -->
+  <g transform="translate(20, 15)">
+    <rect x="0" y="0" width="110" height="16" rx="2" fill="#FFFFFF"/>
+    <rect x="5" y="16" width="100" height="100" fill="#4A90C4" rx="1"/>
+    <rect x="0" y="16" width="5" height="100" fill="#FFFFFF" rx="1"/>
+    <rect x="105" y="16" width="5" height="100" fill="#FFFFFF" rx="1"/>
+    <line x1="8" y1="36" x2="102" y2="36" stroke="#FFFFFF" stroke-width="0.5" opacity="0.2"/>
+    <line x1="8" y1="56" x2="102" y2="56" stroke="#FFFFFF" stroke-width="0.5" opacity="0.2"/>
+    <line x1="8" y1="76" x2="102" y2="76" stroke="#FFFFFF" stroke-width="0.5" opacity="0.2"/>
+    <line x1="8" y1="96" x2="102" y2="96" stroke="#FFFFFF" stroke-width="0.5" opacity="0.2"/>
+    <text x="55" y="78" font-family="Inter, Arial, Helvetica, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="4">EZS</text>
+    <rect x="0" y="116" width="110" height="10" rx="2" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Brand Text -->
+  <g transform="translate(155, 40)">
+    <text font-family="Inter, Arial, Helvetica, sans-serif" font-size="52" font-weight="800" fill="#FFFFFF" letter-spacing="6">EZS</text>
+    <text y="40" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#7AB8E0" letter-spacing="3">EXTERIOR ZIPPER SCREEN</text>
+    <line x1="0" y1="52" x2="220" y2="52" stroke="#7AB8E0" stroke-width="1.5" opacity="0.3"/>
+    <text y="72" font-family="Inter, Arial, Helvetica, sans-serif" font-size="11" font-weight="300" fill="#8A9BAD" letter-spacing="2">by OSCAR</text>
+  </g>
+</svg>

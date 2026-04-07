@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EZS Admin</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/logo/ezs-logo-icon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', 'Noto Sans KR', sans-serif; background: #F5F8FB; color: #2B3A4A; }
+        .admin-header { background: #1E2D3D; padding: 16px 32px; display: flex; align-items: center; justify-content: space-between; }
+        .admin-header h1 { color: #fff; font-size: 18px; font-weight: 600; }
+        .admin-header a { color: #7AB8E0; font-size: 13px; }
+        .admin-body { max-width: 960px; margin: 40px auto; padding: 0 24px; }
+        .admin-card { background: #fff; border-radius: 12px; padding: 32px; margin-bottom: 24px; border: 1px solid rgba(43,92,138,0.08); }
+        .admin-card h2 { font-size: 18px; margin-bottom: 16px; color: #1E2D3D; }
+        .admin-card p { font-size: 14px; color: #8A9BAD; }
+    </style>
+</head>
+<body>
+    <div class="admin-header">
+        <h1>EZS Admin Dashboard</h1>
+        <a href="/">홈으로 돌아가기</a>
+    </div>
+    <div class="admin-body">
+        <div class="admin-card">
+            <h2>관리자 대시보드</h2>
+            <p>Firebase 연동 후 로그인, 제품 관리, 문의 관리 등의 기능이 추가됩니다.</p>
+        </div>
+        <div class="admin-card">
+            <h2>셋업 체크리스트</h2>
+            <p>1. Firebase 프로젝트 생성 → 2. firebase-config.js 설정 → 3. Authentication 활성화 → 4. Firestore 활성화</p>
+        </div>
+    </div>
+</body>
+</html>
